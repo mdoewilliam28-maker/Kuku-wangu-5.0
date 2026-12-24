@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'tz.william.kukuwangu'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'tz.william.kukuwangu'
+        minSdk 23
+        targetSdk 35
+        versionCode 50
+        versionName '5.0'
+    }
+}
